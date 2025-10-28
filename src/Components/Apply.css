@@ -1,0 +1,58 @@
+.apply-form {
+  max-width: 450px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.apply-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.apply-input,
+.apply-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+.apply-input:focus,
+.apply-textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+}
+
+.apply-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.apply-btn {
+  margin-top: 10px;
+  padding: 12px;
+  background: linear-gradient(135deg, #007bff, #00b4ff);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.apply-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #005fcc, #0099dd);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
